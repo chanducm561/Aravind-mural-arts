@@ -1,0 +1,6 @@
+{
+  "name": "Aravind Mural Arts",
+  "description": "Custom wall murals, gym wall art, residential interior murals, commercial wall art, and bespoke portraits by Aravind Mural Arts in Hyderabad, serving projects across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
